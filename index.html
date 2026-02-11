@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CyberMind – Interactive Cybersecurity Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>CyberMind</h1>
+        <p>Interactive Cybersecurity Lab</p>
+    </header>
+
+    <nav>
+        <button onclick="loadModule('home')">Home</button>
+        <button onclick="loadModule('social')">Social Engineering</button>
+        <button onclick="loadModule('password')">Password Analyzer</button>
+        <button onclick="loadModule('phishing')">Phishing Detector</button>
+        <button onclick="loadModule('terminal')">Hacker Terminal</button>
+    </nav>
+
+    <main id="content">
+        <!-- Dynamic content loads here -->
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

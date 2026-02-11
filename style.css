@@ -1,0 +1,263 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+}
+
+.app {
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+}
+
+header h1 {
+    color: #38bdf8;
+    margin: 0;
+}
+
+nav {
+    background: #1e293b;
+    padding: 10px;
+}
+
+nav button {
+    background: #38bdf8;
+    border: none;
+    margin: 5px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: #0ea5e9;
+}
+
+main {
+    padding: 30px;
+}
+input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 15px;
+}
+
+.strength-container {
+    width: 250px;
+    height: 10px;
+    background: #334155;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+#strengthBar {
+    height: 100%;
+    width: 0%;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+}
+.email-card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px auto;
+    width: 350px;
+    text-align: left;
+}
+
+.email-card hr {
+    border: 0.5px solid #334155;
+}
+
+#phishingOptions button {
+    margin: 5px;
+}
+.terminal {
+    background: black;
+    color: #00ff00;
+    width: 500px;
+    height: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    overflow-y: auto;
+    font-family: monospace;
+    border-radius: 8px;
+}
+
+.terminal-input {
+    width: 500px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    background: black;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.terminal-input span {
+    color: #00ff00;
+    margin-right: 5px;
+}
+
+.terminal-input input {
+    background: black;
+    border: none;
+    color: #00ff00;
+    width: 100%;
+    font-family: monospace;
+    outline: none;
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+.app {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+header {
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+    color: #38bdf8;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+}
+
+nav button {
+    background: #1e293b;
+    color: #38bdf8;
+    border: 1px solid #334155;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+nav button:hover {
+    background: #38bdf8;
+    color: black;
+    transform: translateY(-2px);
+}
+
+main {
+    padding: 30px;
+    min-height: 400px;
+    transition: opacity 0.3s ease;
+}
+
+.card, .email-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+input {
+    padding: 10px;
+    width: 260px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 15px;
+    background: #0f172a;
+    color: white;
+}
+
+.strength-container {
+    width: 260px;
+    height: 10px;
+    background: #334155;
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+#strengthBar {
+    height: 100%;
+    width: 0%;
+    border-radius: 5px;
+    transition: width 0.3s ease;
+}
+
+.terminal {
+    background: blac
+;}
+.terminal {
+    background: black;
+    color: #00ff00;
+    max-width: 600px;
+    height: 320px;
+    margin: 20px auto;
+    padding: 15px;
+    overflow-y: auto;
+    font-family: monospace;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #000;
+}
+
+.terminal-input {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    background: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.terminal-input span {
+    color: #00ff00;
+    margin-right: 8px;
+    font-family: monospace;
+}
+
+.terminal-input input {
+    background: black;
+    border: none;
+    color: #00ff00;
+    width: 100%;
+    font-family: monospace;
+    outline: none;
+}
